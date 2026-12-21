@@ -1,0 +1,243 @@
+model,method,setting,fitted_on,tested_on,metric,value,unit
+1 fitted interpolation,"sinc, uniform",every 2nd node (10 m),nothing,rupture C,wall displacement error,0.0029169706777944443,relative rms
+1 fitted interpolation,"sinc, uniform",every 2nd node (10 m),nothing,rupture C,wall acceleration error,0.006015213582786978,relative rms
+1 fitted interpolation,"sinc, uniform",every 2nd node (10 m),nothing,4 new random ruptures,wall displacement error,0.0025056547597499612,relative rms
+1 fitted interpolation,"sinc, uniform",every 2nd node (10 m),nothing,4 new random ruptures,wall acceleration error,0.005953435383536209,relative rms
+1 fitted interpolation,"sinc, uniform",every 2nd node (10 m),nothing,-,stored share of wall nodes,0.5039153439153439,fraction
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),ruptures A and B,rupture C,wall displacement error,0.00011590799577385949,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),ruptures A and B,rupture C,wall acceleration error,0.0005923571076293576,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),ruptures A and B,4 new random ruptures,wall displacement error,0.00011249677533774357,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),ruptures A and B,4 new random ruptures,wall acceleration error,0.0006562965857018693,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),ruptures A and B,-,stored share of wall nodes,0.5039153439153439,fraction
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),18 ruptures,rupture C,wall displacement error,0.00012286864869818422,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),18 ruptures,rupture C,wall acceleration error,0.0005889726631304683,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),18 ruptures,4 new random ruptures,wall displacement error,0.00010617398986418194,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),18 ruptures,4 new random ruptures,wall acceleration error,0.0006250921105812867,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),18 ruptures,-,stored share of wall nodes,0.5039153439153439,fraction
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),rupture C,rupture C,wall displacement error,0.00010684899458476253,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),rupture C,rupture C,wall acceleration error,0.000564112069223997,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),rupture C,4 new random ruptures,wall displacement error,0.00011991529676832787,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),rupture C,4 new random ruptures,wall acceleration error,0.000664451604421344,relative rms
+1 fitted interpolation,"fitted, uniform",every 2nd node (10 m),rupture C,-,stored share of wall nodes,0.5039153439153439,fraction
+1 fitted interpolation,"sinc, uniform",every 4th node (20 m),nothing,rupture C,wall displacement error,0.007265978562531155,relative rms
+1 fitted interpolation,"sinc, uniform",every 4th node (20 m),nothing,rupture C,wall acceleration error,0.015736445697561614,relative rms
+1 fitted interpolation,"sinc, uniform",every 4th node (20 m),nothing,4 new random ruptures,wall displacement error,0.006360792836653189,relative rms
+1 fitted interpolation,"sinc, uniform",every 4th node (20 m),nothing,4 new random ruptures,wall acceleration error,0.016122444402393715,relative rms
+1 fitted interpolation,"sinc, uniform",every 4th node (20 m),nothing,-,stored share of wall nodes,0.25587301587301586,fraction
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),ruptures A and B,rupture C,wall displacement error,0.0009520081990791174,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),ruptures A and B,rupture C,wall acceleration error,0.002700437701470822,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),ruptures A and B,4 new random ruptures,wall displacement error,0.0009067892151902538,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),ruptures A and B,4 new random ruptures,wall acceleration error,0.0030334465588815742,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),ruptures A and B,-,stored share of wall nodes,0.25587301587301586,fraction
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),18 ruptures,rupture C,wall displacement error,0.0009815193570059844,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),18 ruptures,rupture C,wall acceleration error,0.0027458418023232523,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),18 ruptures,4 new random ruptures,wall displacement error,0.0008476917564418058,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),18 ruptures,4 new random ruptures,wall acceleration error,0.002768764812778579,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),18 ruptures,-,stored share of wall nodes,0.25587301587301586,fraction
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),rupture C,rupture C,wall displacement error,0.0008860276747584168,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),rupture C,rupture C,wall acceleration error,0.0024553822864787065,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),rupture C,4 new random ruptures,wall displacement error,0.0009766306478453184,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),rupture C,4 new random ruptures,wall acceleration error,0.0031822537052970984,relative rms
+1 fitted interpolation,"fitted, uniform",every 4th node (20 m),rupture C,-,stored share of wall nodes,0.25587301587301586,fraction
+1 fitted interpolation,"sinc, uniform",every 8th node (40 m),nothing,rupture C,wall displacement error,0.09865176947896429,relative rms
+1 fitted interpolation,"sinc, uniform",every 8th node (40 m),nothing,rupture C,wall acceleration error,0.3267414979822649,relative rms
+1 fitted interpolation,"sinc, uniform",every 8th node (40 m),nothing,4 new random ruptures,wall displacement error,0.09216384787357963,relative rms
+1 fitted interpolation,"sinc, uniform",every 8th node (40 m),nothing,4 new random ruptures,wall acceleration error,0.34949166542287985,relative rms
+1 fitted interpolation,"sinc, uniform",every 8th node (40 m),nothing,-,stored share of wall nodes,0.13185185185185186,fraction
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),ruptures A and B,rupture C,wall displacement error,0.02942077710338379,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),ruptures A and B,rupture C,wall acceleration error,0.11164321890876742,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),ruptures A and B,4 new random ruptures,wall displacement error,0.036028442130301264,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),ruptures A and B,4 new random ruptures,wall acceleration error,0.15924686105791624,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),ruptures A and B,-,stored share of wall nodes,0.13185185185185186,fraction
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),18 ruptures,rupture C,wall displacement error,0.030953205752522226,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),18 ruptures,rupture C,wall acceleration error,0.11378063121636378,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),18 ruptures,4 new random ruptures,wall displacement error,0.03199551530956601,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),18 ruptures,4 new random ruptures,wall acceleration error,0.13836188966329696,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),18 ruptures,-,stored share of wall nodes,0.13185185185185186,fraction
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),rupture C,rupture C,wall displacement error,0.028141655544042722,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),rupture C,rupture C,wall acceleration error,0.10504638756944527,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),rupture C,4 new random ruptures,wall displacement error,0.03906204812645676,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),rupture C,4 new random ruptures,wall acceleration error,0.16656777487186836,relative rms
+1 fitted interpolation,"fitted, uniform",every 8th node (40 m),rupture C,-,stored share of wall nodes,0.13185185185185186,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",18 ruptures,rupture C,wall displacement error,0.0037615473346665563,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",18 ruptures,rupture C,wall acceleration error,0.012489782822276186,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",18 ruptures,4 new random ruptures,wall displacement error,0.003506027284047952,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",18 ruptures,4 new random ruptures,wall acceleration error,0.013258662808222176,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",18 ruptures,-,stored share of wall nodes,0.14772486772486773,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",ruptures A and B,rupture C,wall displacement error,0.003705751177761879,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",ruptures A and B,rupture C,wall acceleration error,0.012792774804466275,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",ruptures A and B,4 new random ruptures,wall displacement error,0.004222800984926943,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",ruptures A and B,4 new random ruptures,wall acceleration error,0.017254190585780958,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.03",ruptures A and B,-,stored share of wall nodes,0.14899470899470899,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",18 ruptures,rupture C,wall displacement error,0.0019714427345125995,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",18 ruptures,rupture C,wall acceleration error,0.005641150161908822,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",18 ruptures,4 new random ruptures,wall displacement error,0.0018424538508631523,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",18 ruptures,4 new random ruptures,wall acceleration error,0.005804251840618615,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",18 ruptures,-,stored share of wall nodes,0.15746031746031747,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",ruptures A and B,rupture C,wall displacement error,0.0018859128782280955,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",ruptures A and B,rupture C,wall acceleration error,0.005402380428472193,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",ruptures A and B,4 new random ruptures,wall displacement error,0.0020274959506807874,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",ruptures A and B,4 new random ruptures,wall acceleration error,0.006519353448343998,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.01",ruptures A and B,-,stored share of wall nodes,0.15746031746031747,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",18 ruptures,rupture C,wall displacement error,0.0007774971436936376,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",18 ruptures,rupture C,wall acceleration error,0.002399608647209801,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",18 ruptures,4 new random ruptures,wall displacement error,0.000658750917716185,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",18 ruptures,4 new random ruptures,wall acceleration error,0.0023700112767436696,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",18 ruptures,-,stored share of wall nodes,0.18306878306878308,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",ruptures A and B,rupture C,wall displacement error,0.0007092784570132634,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",ruptures A and B,rupture C,wall acceleration error,0.0022828325850922804,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",ruptures A and B,4 new random ruptures,wall displacement error,0.0006864222214708972,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",ruptures A and B,4 new random ruptures,wall acceleration error,0.00253211855648816,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.003",ruptures A and B,-,stored share of wall nodes,0.18306878306878308,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",18 ruptures,rupture C,wall displacement error,0.00033098675337848706,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",18 ruptures,rupture C,wall acceleration error,0.0012629315351027107,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",18 ruptures,4 new random ruptures,wall displacement error,0.000282056206299886,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",18 ruptures,4 new random ruptures,wall acceleration error,0.0012580804300291236,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",18 ruptures,-,stored share of wall nodes,0.21566137566137566,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",ruptures A and B,rupture C,wall displacement error,0.00027975537669895325,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",ruptures A and B,rupture C,wall acceleration error,0.0011380263184666,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",ruptures A and B,4 new random ruptures,wall displacement error,0.0002805692922900743,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",ruptures A and B,4 new random ruptures,wall acceleration error,0.0012590915715221032,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.001",ruptures A and B,-,stored share of wall nodes,0.21798941798941798,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",18 ruptures,rupture C,wall displacement error,0.0001043132852320874,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",18 ruptures,rupture C,wall acceleration error,0.0005412451560909812,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",18 ruptures,4 new random ruptures,wall displacement error,9.250636426415115e-05,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",18 ruptures,4 new random ruptures,wall acceleration error,0.0005702399549177013,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",18 ruptures,-,stored share of wall nodes,0.2903703703703704,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",ruptures A and B,rupture C,wall displacement error,0.00010030796898511755,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",ruptures A and B,rupture C,wall acceleration error,0.0005394468266474282,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",ruptures A and B,4 new random ruptures,wall displacement error,0.00010504425617226036,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",ruptures A and B,4 new random ruptures,wall acceleration error,0.0006020025999147973,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0003",ruptures A and B,-,stored share of wall nodes,0.2884656084656085,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",18 ruptures,rupture C,wall displacement error,4.163259186810881e-05,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",18 ruptures,rupture C,wall acceleration error,0.00025088973185565704,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",18 ruptures,4 new random ruptures,wall displacement error,3.668445258151561e-05,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",18 ruptures,4 new random ruptures,wall acceleration error,0.0002716387869158255,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",18 ruptures,-,stored share of wall nodes,0.49164021164021166,fraction
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",ruptures A and B,rupture C,wall displacement error,4.005459427095504e-05,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",ruptures A and B,rupture C,wall acceleration error,0.00024666717308351275,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",ruptures A and B,4 new random ruptures,wall displacement error,4.0441453442605114e-05,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",ruptures A and B,4 new random ruptures,wall acceleration error,0.0002798128510655355,relative rms
+1 fitted interpolation,"fitted, adaptive","adaptive, tolerance 0.0001",ruptures A and B,-,stored share of wall nodes,0.4895238095238095,fraction
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"18 fitting ruptures, training walls",wall displacement error,0.006617177928328462,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"5 ruptures kept out, training walls",wall displacement error,0.006679186662803506,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","18 fitting ruptures, training walls",wall displacement error,0.0009472229220681922,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","5 ruptures kept out, training walls",wall displacement error,0.0009823315773957665,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"first training: loss per node, rate 2e-3, batches of 1024","19 training walls, 18 ruptures","18 fitting ruptures, training walls",wall displacement error,0.006377408165211031,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"first training: loss per node, rate 2e-3, batches of 1024","19 training walls, 18 ruptures","5 ruptures kept out, training walls",wall displacement error,0.006426839160214868,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"18 fitting ruptures, held-out walls",wall displacement error,0.006597594416096613,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"5 ruptures kept out, held-out walls",wall displacement error,0.006777855670060807,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","18 fitting ruptures, held-out walls",wall displacement error,0.0006868296511649319,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","5 ruptures kept out, held-out walls",wall displacement error,0.0006754881182166588,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"first training: loss per node, rate 2e-3, batches of 1024","19 training walls, 18 ruptures","18 fitting ruptures, held-out walls",wall displacement error,0.006320131886333248,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"first training: loss per node, rate 2e-3, batches of 1024","19 training walls, 18 ruptures","5 ruptures kept out, held-out walls",wall displacement error,0.006505257389226787,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"18 fitting ruptures, training walls",median node displacement error,0.0034941034500987796,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"5 ruptures kept out, training walls",median node displacement error,0.003487160147320219,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"second training: energy loss, all nodes per step","19 training walls, 18 ruptures","18 fitting ruptures, training walls",wall displacement error,0.0028404937567555865,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"second training: energy loss, all nodes per step","19 training walls, 18 ruptures","18 fitting ruptures, training walls",median node displacement error,0.0015220613388032649,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"second training: energy loss, all nodes per step","19 training walls, 18 ruptures","5 ruptures kept out, training walls",wall displacement error,0.0029506826327463705,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"second training: energy loss, all nodes per step","19 training walls, 18 ruptures","5 ruptures kept out, training walls",median node displacement error,0.0015390430514607995,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","18 fitting ruptures, training walls",median node displacement error,0.00010664632929111816,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","5 ruptures kept out, training walls",median node displacement error,0.00011491583904557981,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"18 fitting ruptures, held-out walls",median node displacement error,0.0033182114923807184,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"5 ruptures kept out, held-out walls",median node displacement error,0.0033298133873363614,relative rms
+2 CNN weights from the velocity model,copied from the adjacent training walls,every 4th node (20 m),"adjacent walls, 18 ruptures","18 fitting ruptures, held-out walls",wall displacement error,0.04006061036850674,relative rms
+2 CNN weights from the velocity model,copied from the adjacent training walls,every 4th node (20 m),"adjacent walls, 18 ruptures","18 fitting ruptures, held-out walls",median node displacement error,0.0019649334850471867,relative rms
+2 CNN weights from the velocity model,copied from the adjacent training walls,every 4th node (20 m),"adjacent walls, 18 ruptures","5 ruptures kept out, held-out walls",wall displacement error,0.035501791563948525,relative rms
+2 CNN weights from the velocity model,copied from the adjacent training walls,every 4th node (20 m),"adjacent walls, 18 ruptures","5 ruptures kept out, held-out walls",median node displacement error,0.0020119013981730097,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"second training: energy loss, all nodes per step","19 training walls, 18 ruptures","18 fitting ruptures, held-out walls",wall displacement error,0.007109180668291741,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"second training: energy loss, all nodes per step","19 training walls, 18 ruptures","18 fitting ruptures, held-out walls",median node displacement error,0.006292503171747552,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"second training: energy loss, all nodes per step","19 training walls, 18 ruptures","5 ruptures kept out, held-out walls",wall displacement error,0.007124512838401154,relative rms
+2 CNN weights from the velocity model,1D CNN from the velocity model,"second training: energy loss, all nodes per step","19 training walls, 18 ruptures","5 ruptures kept out, held-out walls",median node displacement error,0.006323049920366494,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","18 fitting ruptures, held-out walls",median node displacement error,8.126648150026936e-05,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","5 ruptures kept out, held-out walls",median node displacement error,8.773720519874408e-05,relative rms
+3-4 reference coders,plain quantisation + entropy code,measured point at error 1.000e-02,nothing,5 ruptures kept out,bits per stored sample,6.345896611408625,bits
+3-4 reference coders,plain quantisation + entropy code,measured point at error 1.000e-03,nothing,5 ruptures kept out,bits per stored sample,9.460268188719017,bits
+3-4 reference coders,plain quantisation + entropy code,measured point at error 1.000e-04,nothing,5 ruptures kept out,bits per stored sample,12.518315836196289,bits
+3-4 reference coders,plain quantisation + entropy code,brought to error 0.001,nothing,5 ruptures kept out,bits per stored sample,9.460268188719017,bits
+3-4 reference coders,plain quantisation + entropy code,brought to error 0.0001,nothing,5 ruptures kept out,bits per stored sample,12.518315836196289,bits
+3-4 reference coders,ZFP (actual bytes),measured point at error 7.681e-04,nothing,5 ruptures kept out,bits per stored sample,7.6823190409640425,bits
+3-4 reference coders,ZFP (actual bytes),measured point at error 2.361e-04,nothing,5 ruptures kept out,bits per stored sample,9.342988852369132,bits
+3-4 reference coders,ZFP (actual bytes),measured point at error 7.963e-05,nothing,5 ruptures kept out,bits per stored sample,10.885799509516161,bits
+3-4 reference coders,ZFP (actual bytes),measured point at error 2.399e-05,nothing,5 ruptures kept out,bits per stored sample,12.58094979841293,bits
+3-4 reference coders,ZFP (actual bytes),measured point at error 8.001e-06,nothing,5 ruptures kept out,bits per stored sample,14.131846585237211,bits
+3-4 reference coders,ZFP (actual bytes),measured point at error 2.404e-06,nothing,5 ruptures kept out,bits per stored sample,15.832794476544086,bits
+3-4 reference coders,ZFP (actual bytes),brought to error 0.001,nothing,5 ruptures kept out,bits per stored sample,7.310779940751436,bits
+3-4 reference coders,ZFP (actual bytes),brought to error 0.0001,nothing,5 ruptures kept out,bits per stored sample,10.56250463468324,bits
+3-4 reference coders,DCT + entropy code,measured point at error 2.302e-03,nothing,5 ruptures kept out,bits per stored sample,3.1830312199125377,bits
+3-4 reference coders,DCT + entropy code,measured point at error 8.304e-04,nothing,5 ruptures kept out,bits per stored sample,4.381781833932055,bits
+3-4 reference coders,DCT + entropy code,measured point at error 2.660e-04,nothing,5 ruptures kept out,bits per stored sample,5.836254325380482,bits
+3-4 reference coders,DCT + entropy code,measured point at error 9.275e-05,nothing,5 ruptures kept out,bits per stored sample,7.261764607771073,bits
+3-4 reference coders,DCT + entropy code,measured point at error 2.884e-05,nothing,5 ruptures kept out,bits per stored sample,8.89074209380723,bits
+3-4 reference coders,DCT + entropy code,brought to error 0.001,nothing,5 ruptures kept out,bits per stored sample,4.163243090508524,bits
+3-4 reference coders,DCT + entropy code,brought to error 0.0001,nothing,5 ruptures kept out,bits per stored sample,7.159885784173974,bits
+3-4 reference coders,linear prediction in time,measured point at error 9.556e-03,18 ruptures,5 ruptures kept out,bits per stored sample,3.0887343883514404,bits
+3-4 reference coders,linear prediction in time,measured point at error 9.585e-04,18 ruptures,5 ruptures kept out,bits per stored sample,4.741267204284668,bits
+3-4 reference coders,linear prediction in time,measured point at error 9.591e-05,18 ruptures,5 ruptures kept out,bits per stored sample,7.191171169281006,bits
+3-4 reference coders,linear prediction in time,brought to error 0.001,18 ruptures,5 ruptures kept out,bits per stored sample,4.710825975394498,bits
+3-4 reference coders,linear prediction in time,brought to error 0.0001,18 ruptures,5 ruptures kept out,bits per stored sample,7.146713526395265,bits
+3-4 reference coders,linear prediction in space and time,measured point at error 9.343e-03,18 ruptures,5 ruptures kept out,bits per stored sample,2.157146453857422,bits
+3-4 reference coders,linear prediction in space and time,measured point at error 9.551e-04,18 ruptures,5 ruptures kept out,bits per stored sample,3.7659409046173096,bits
+3-4 reference coders,linear prediction in space and time,measured point at error 9.599e-05,18 ruptures,5 ruptures kept out,bits per stored sample,5.883654594421387,bits
+3-4 reference coders,linear prediction in space and time,brought to error 0.001,18 ruptures,5 ruptures kept out,bits per stored sample,3.7335179065792,bits
+3-4 reference coders,linear prediction in space and time,brought to error 0.0001,18 ruptures,5 ruptures kept out,bits per stored sample,5.845894065340709,bits
+3 LSTM coder,LSTM predictor,measured point at error 9.826e-04,18 ruptures,5 ruptures kept out,bits per stored sample,3.432701587677002,bits
+3 LSTM coder,LSTM predictor,measured point at error 9.963e-05,18 ruptures,5 ruptures kept out,bits per stored sample,6.015932083129883,bits
+3 LSTM coder,LSTM predictor,brought to error 0.001,18 ruptures,5 ruptures kept out,bits per stored sample,3.412924820474932,bits
+3 LSTM coder,LSTM predictor,brought to error 0.0001,18 ruptures,5 ruptures kept out,bits per stored sample,6.01169302034308,bits
+4 dilated 1D CNN coder,dilated 1D CNN predictor,measured point at error 9.898e-04,18 ruptures,5 ruptures kept out,bits per stored sample,3.2326300144195557,bits
+4 dilated 1D CNN coder,dilated 1D CNN predictor,measured point at error 1.003e-04,18 ruptures,5 ruptures kept out,bits per stored sample,5.5335493087768555,bits
+4 dilated 1D CNN coder,dilated 1D CNN predictor,brought to error 0.001,18 ruptures,5 ruptures kept out,bits per stored sample,3.2222947355042324,bits
+4 dilated 1D CNN coder,dilated 1D CNN predictor,brought to error 0.0001,18 ruptures,5 ruptures kept out,bits per stored sample,5.536721422624056,bits
+3 LSTM coder,LSTM predictor,size,-,-,parameters,8961.0,count
+4 dilated 1D CNN coder,dilated 1D CNN predictor,size,-,-,parameters,20561.0,count
+5 neural field of a wall sheet,SIREN,"width 16, 609 parameters",the sheet itself,the sheet itself,stored bytes,2436.0,bytes
+5 neural field of a wall sheet,SIREN,"width 16, 609 parameters",the sheet itself,the sheet itself,sheet error,0.8146971464157104,relative rms
+5 neural field of a wall sheet,SIREN,"width 32, 2241 parameters",the sheet itself,the sheet itself,stored bytes,8964.0,bytes
+5 neural field of a wall sheet,SIREN,"width 32, 2241 parameters",the sheet itself,the sheet itself,sheet error,0.4275459051132202,relative rms
+5 neural field of a wall sheet,SIREN,"width 64, 8577 parameters",the sheet itself,the sheet itself,stored bytes,34308.0,bytes
+5 neural field of a wall sheet,SIREN,"width 64, 8577 parameters",the sheet itself,the sheet itself,sheet error,0.07965545356273651,relative rms
+5 neural field of a wall sheet,SIREN,"width 128, 33537 parameters",the sheet itself,the sheet itself,stored bytes,134148.0,bytes
+5 neural field of a wall sheet,SIREN,"width 128, 33537 parameters",the sheet itself,the sheet itself,sheet error,0.0003901942982338369,relative rms
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.01,the sheet itself,the sheet itself,stored bytes with weights,7256.0,bytes
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.01,the sheet itself,the sheet itself,sheet error,0.0010123653749271183,relative rms
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.003,the sheet itself,the sheet itself,stored bytes with weights,8384.0,bytes
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.003,the sheet itself,the sheet itself,sheet error,0.0006728096227834399,relative rms
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.001,the sheet itself,the sheet itself,stored bytes with weights,9416.0,bytes
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.001,the sheet itself,the sheet itself,sheet error,0.0006397373624802174,relative rms
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.0003,the sheet itself,the sheet itself,stored bytes with weights,10536.0,bytes
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.0003,the sheet itself,the sheet itself,sheet error,0.0006363986356167121,relative rms
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.0001,the sheet itself,the sheet itself,stored bytes with weights,11568.0,bytes
+5 neural field of a wall sheet,"every 4th node, ZFP, fitted weights",ZFP tolerance 0.0001,the sheet itself,the sheet itself,sheet error,0.0006361696616083512,relative rms
+5 neural field of a wall sheet,raw sheet,single precision,-,-,stored bytes,81324.0,bytes
+6 learned site restore,"linear filter, +-0.8 s","31 wall traces, window of 41 samples",4 ruptures,5 ruptures kept out,site displacement error,0.3804679328716486,relative rms
+6 learned site restore,1D CNN,"31 wall traces, window of 41 samples",4 ruptures,5 ruptures kept out,site displacement error,0.28441686269630706,relative rms
+6 learned site restore,LSTM,"31 wall traces, window of 41 samples",4 ruptures,5 ruptures kept out,site displacement error,0.6214377655301748,relative rms
+6 learned site restore,linear filter + 1D CNN,"31 wall traces, window of 41 samples",4 ruptures,5 ruptures kept out,site displacement error,0.3785554666629949,relative rms
+6 learned site restore,linear filter + LSTM,"31 wall traces, window of 41 samples",4 ruptures,5 ruptures kept out,site displacement error,0.3785305982996286,relative rms
+6 learned site restore,"linear filter, +-0.8 s","31 wall traces, window of 41 samples",8 ruptures,5 ruptures kept out,site displacement error,0.07598907214659978,relative rms
+6 learned site restore,1D CNN,"31 wall traces, window of 41 samples",8 ruptures,5 ruptures kept out,site displacement error,0.15871777929123262,relative rms
+6 learned site restore,LSTM,"31 wall traces, window of 41 samples",8 ruptures,5 ruptures kept out,site displacement error,0.3174470887368821,relative rms
+6 learned site restore,linear filter + 1D CNN,"31 wall traces, window of 41 samples",8 ruptures,5 ruptures kept out,site displacement error,0.07598985454122012,relative rms
+6 learned site restore,linear filter + LSTM,"31 wall traces, window of 41 samples",8 ruptures,5 ruptures kept out,site displacement error,0.0759883533617107,relative rms
+6 learned site restore,"linear filter, +-0.8 s","31 wall traces, window of 41 samples",18 ruptures,5 ruptures kept out,site displacement error,0.027534915768701915,relative rms
+6 learned site restore,1D CNN,"31 wall traces, window of 41 samples",18 ruptures,5 ruptures kept out,site displacement error,0.13954480732594227,relative rms
+6 learned site restore,LSTM,"31 wall traces, window of 41 samples",18 ruptures,5 ruptures kept out,site displacement error,0.28103972582871933,relative rms
+6 learned site restore,linear filter + 1D CNN,"31 wall traces, window of 41 samples",18 ruptures,5 ruptures kept out,site displacement error,0.02752490723221683,relative rms
+6 learned site restore,linear filter + LSTM,"31 wall traces, window of 41 samples",18 ruptures,5 ruptures kept out,site displacement error,0.02753469394774831,relative rms
+6 learned site restore,"linear filter, +-0.16 s",31 wall traces,18 ruptures,5 ruptures kept out,site displacement error,0.40555245000809775,relative rms
+6 learned site restore,"linear filter, +-0.32 s",31 wall traces,18 ruptures,5 ruptures kept out,site displacement error,0.14136854676819885,relative rms
+6 learned site restore,"linear filter, +-0.48 s",31 wall traces,18 ruptures,5 ruptures kept out,site displacement error,0.1079628941829237,relative rms
+6 learned site restore,"linear filter, +-0.8 s",31 wall traces,18 ruptures,5 ruptures kept out,site displacement error,0.027534915768701915,relative rms
+6 learned site restore,"linear filter, +-1.2 s",31 wall traces,18 ruptures,5 ruptures kept out,site displacement error,0.024266657139707198,relative rms
+6 learned site restore,"linear filter, +-1.6 s",31 wall traces,18 ruptures,5 ruptures kept out,site displacement error,0.015494494739969384,relative rms
+2 CNN weights from the velocity model,copied from the adjacent training walls,every 4th node (20 m),"adjacent walls, 18 ruptures","5 ruptures kept out, held-out wall at x = 1300 m (basin flank)",wall displacement error,0.10720951083297599,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"5 ruptures kept out, held-out wall at x = 1300 m (basin flank)",wall displacement error,0.013110387501487845,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","5 ruptures kept out, held-out wall at x = 1300 m (basin flank)",wall displacement error,0.0009703887402444689,relative rms
+2 CNN weights from the velocity model,copied from the adjacent training walls,every 4th node (20 m),"adjacent walls, 18 ruptures","5 ruptures kept out, held-out wall at x = 2900 m (basin flank)",wall displacement error,0.21944522904532374,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"5 ruptures kept out, held-out wall at x = 2900 m (basin flank)",wall displacement error,0.015501715320200025,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","5 ruptures kept out, held-out wall at x = 2900 m (basin flank)",wall displacement error,0.0014937495874435712,relative rms
+2 CNN weights from the velocity model,copied from the adjacent training walls,every 4th node (20 m),"adjacent walls, 18 ruptures","5 ruptures kept out, the other 16 held-out walls",wall displacement error,0.007670015460417416,relative rms
+2 CNN weights from the velocity model,band-limited,every 4th node (20 m),nothing,"5 ruptures kept out, the other 16 held-out walls",wall displacement error,0.007333101731170669,relative rms
+2 CNN weights from the velocity model,fitted on the wall itself,every 4th node (20 m),"the wall, 18 ruptures","5 ruptures kept out, the other 16 held-out walls",wall displacement error,0.0007502099394436807,relative rms
+2 CNN weights from the velocity model,copied from the adjacent training walls,every 4th node (20 m),"adjacent walls, 18 ruptures","5 ruptures kept out, held-out walls",share of the error energy on the two walls on the basin flanks,0.9675903998859625,fraction

@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+blosc2
+jax
+optax
+psutil
